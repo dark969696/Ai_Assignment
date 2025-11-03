@@ -1,0 +1,10 @@
+SGD (Stochastic Gradient Descent): Updates model parameters using the gradient calculated from a single training sample or a small mini-batch.
+Momentum: Helps accelerate SGD in the correct direction by adding a fraction of the previous update vector to the current one.
+NAG (Nesterov Accelerated Gradient): A "smarter" version of Momentum that calculates the gradient after "looking ahead" in the direction of the momentum step.
+Adagrad (Adaptive Gradient Algorithm): Adapts the learning rate for each parameter, giving smaller updates to frequent parameters and larger updates to infrequent ones.
+RMSprop (Root Mean Square Propagation): Resolves Adagrad's diminishing learning rate by using a moving average of squared gradients instead of summing all past ones.
+Adadelta: An extension of RMSprop that removes the need to set a base learning rate entirely.
+Adam (Adaptive Moment Estimation): Combines the ideas of Momentum (using the first moment) and RMSprop (using the second moment) to compute adaptive learning rates.
+Adamax: A variant of the Adam optimizer that uses the infinity norm (L_\infty) for the second moment, which can provide more stable updates.
+Nadam (Nesterov-accelerated Adam): Integrates Nesterov Accelerated Gradient (NAG) into the Adam optimizer for potentially faster convergence.
+L-BFGS (Limited-memory BFGS): A quasi-Newton method that approximates the inverse Hessian matrix to find the optimal direction, often used in full-batch settings.
